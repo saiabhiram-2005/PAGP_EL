@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aksharascan"
+version = "0.1.0"
+description = "GPU-Accelerated Indic Text Processing & Parallel-Prefix Unicode Segmentation Engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "AksharaScan Contributors"}
+]
+keywords = [
+    "unicode",
+    "grapheme",
+    "uax29",
+    "indic",
+    "kannada",
+    "akshara",
+    "gpu",
+    "cuda",
+    "parallel-prefix",
+    "numba"
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "numba>=0.60.0",
+    "psutil>=5.9.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "numba-cuda>=0.1.0",
+]
+web = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "httpx>=0.27.0",
+    "regex>=2024.0.0",
+    "stringzilla>=4.0.0",
+    "nbformat>=5.10.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["aksharascan*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"

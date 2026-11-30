@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/clusterstrip.tsx","./src/components/sidebarnav.tsx","./src/components/themetoggle.tsx","./src/pages/architecturepage.tsx","./src/pages/inspectorpage.tsx","./src/pages/performancelabpage.tsx","./src/pages/playgroundpage.tsx","./src/pages/researchpage.tsx"],"version":"5.8.3"}

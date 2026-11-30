@@ -1,0 +1,13 @@
+{
+  "source": "measured_apple_m5_cpu_plus_analytical_gpu_defaults",
+  "cpu_brand": "Apple M5",
+  "cpu_serial_mb_s": 677.14,
+  "cpu_parallel_mb_s": 1292.87,
+  "cpu_parallel_chunk_bytes": 131072,
+  "cpu_parallel_overhead_ms": 0.25,
+  "cpu_parallel_threshold_bytes": 65536,
+  "gpu_launch_overhead_ms": 0.35,
+  "gpu_pcie_gb_s": 10.0,
+  "gpu_kernel_gb_s": 12.0,
+  "gpu_break_even_bytes": 1048576
+}
